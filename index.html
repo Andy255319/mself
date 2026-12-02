@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 
 <head>
@@ -327,6 +328,10 @@
       margin: 0;
     }
 
+    .card-body p + p {
+      margin-top: 1rem;
+    }
+
     /* Highlight lead card */
     .card.is-intro {
       border-left: 4px solid var(--accent);
@@ -434,10 +439,11 @@
       </a>
 
       <nav class="nav-links" aria-label="자기소개서 목차">
-        <a href="#intro">자기소개</a>
-        <a href="#field">현장으로 시작</a>
-        <a href="#collaboration">직군 간 협업</a>
-        <a href="#verification">단계별 검증</a>
+        <a href="#motivation">지원동기</a>
+        <a href="#growth">성장과정</a>
+        <a href="#personality">성격의 장단점</a>
+        <a href="#experience">직무 관련 경험</a>
+        <a href="#aspiration">입사 후 포부</a>
       </nav>
 
       <div class="actions">
@@ -475,43 +481,58 @@
     </section>
 
     <div class="sections">
-      <article class="card is-intro" id="intro" aria-labelledby="heading-intro">
+      <article class="card is-intro" id="motivation" aria-labelledby="heading-motivation">
         <div class="card-header">
           <span class="section-index">01</span>
-          <h2 class="card-title" id="heading-intro">자기소개</h2>
+          <h2 class="card-title" id="heading-motivation">지원동기</h2>
         </div>
         <div class="card-body">
-          <p>네트워크 엔지니어 지원자 김민승입니다. 야전 통신소에서 LAN 케이블을 직접 압착하던 현장 경험부터 이중화와 VPN 망을 구성해 본 프로젝트까지, 통신이 끊겼을 때 원인을 하나씩 짚어가며 복구하는 일을 해왔습니다. 이론만 아는 데서 멈추지 않고, 물리 계층부터 한 단계씩 확인하면서 망을 구성하고 문제를 찾는 편입니다.</p>
+          <p>군에서 2년간 통신병과로 복무하며 처음 네트워크 현장을 접했습니다. 당시 선로 포설과 포트 추적, 여단 망 Ping·tracert 모니터링을 도우며 물리적인 연결이 끊기면 업무 전체가 멈춘다는 사실을 가까이서 지켜봤습니다. 특히 수송부 파견 중 PC 1대의 인트라넷이 끊겼을 때, 처음에는 스위치 고장이라 넘겨짚었다가 소대장님 조언으로 VoIP 전화기 먹통을 확인하고 LAN선을 다시 압착해 복구하면서 네트워크가 어떻게 이어지는지 제대로 알고 싶다는 생각이 커졌습니다.</p>
+          <p>전역 후에는 통신선로기능사, 네트워크관리사 2급, CCNA를 취득하며 이론을 정리했고, SKT Aleph 부트캠프에서 기업망을 직접 설계하고 검증해 보며 진로를 굳혔습니다. 책상 위 이론보다 실제 장비와 트래픽 흐름을 확인하며 안정적인 통신 환경을 지키는 일에 매력을 느껴 네트워크 엔지니어 직무에 지원했습니다.</p>
         </div>
       </article>
 
-      <article class="card" id="field" aria-labelledby="heading-field">
+      <article class="card" id="growth" aria-labelledby="heading-growth">
         <div class="card-header">
           <span class="section-index">02</span>
-          <h2 class="card-title" id="heading-field">현장으로 시작</h2>
+          <h2 class="card-title" id="heading-growth">성장과정</h2>
         </div>
         <div class="card-body">
-          <p>육군 통신병으로 입대해 통신망 운용을 더 익히고 싶어 복무를 연장했고, 전문하사로 6개월간 근무했습니다. 하사 시절 수송부에 파견되어 근무하던 중, 수송계원 PC의 인트라넷이 되지 않는 것을 발견하고 직접 조치하겠다고 나섰습니다. 처음에는 스위치 고장이라 생각해 여분 장비부터 찾았는데, 중대 상사님이 VoIP 전화기 연결부터 확인해 보라고 조언해 주셨습니다. 다시 확인해 보니 해당 자리의 VoIP 전화기가 먹통이었습니다. 스위치와 전화기 사이의 LAN선을 점검한 뒤, 전화기에 꽂힌 케이블을 빼서 직접 RJ-45 압착을 다시 하고 전화기를 재부팅하자 인트라넷 통신이 바로 돌아왔습니다. 이 외에도 담당 안테나 장애 정비에 따라다니며 전파 간섭을 확인하는 방법과 선로 식별 절차를 현장에서 익혔습니다. 전역 후에는 학교 수업과 자격증, 부트캠프를 거치며 기본기를 정리했습니다. CCNA를 준비할 때는 덤프 문제를 그냥 외우지 않고, longest prefix match → AD → metric 우선순위나 SDN과 제어 기반 아키텍처 차이처럼 풀이가 이상한 부분들을 AI와 교차 확인해 가며 개념을 바로잡았습니다.</p>
+          <p>대학 저학년 시절에는 비대면 수업이 길어지며 전공에 뚜렷한 방향을 잡지 못했습니다. 전환점이 된 것은 군 복무였습니다. 통신병으로 입대해 현장을 접한 뒤 실무를 더 익히고 싶어 전문하사로 6개월 연장 복무했고, 복무 중 틈틈이 공부해 통신선로기능사와 지게차기능사를 취득했습니다.</p>
+          <p>특히 수송부에 2개월간 파견되어 처음 해 보는 차량 정비를 맡았을 때 태도가 많이 바뀌었습니다. 간부였지만 정비 경험이 전혀 없었기에 병사들에게 존댓말로 토크렌치 사용법과 오일·필터 교체 순서를 물으며 바닥부터 배웠습니다. 모르는 것을 숨기지 않고 배우며 일한 덕분에 파견을 무사히 마칠 수 있었습니다. 복학 후에는 학점 4.02를 유지하면서도 진짜 실력을 쌓고자 CCNA 실습과 부트캠프에 집중했습니다. 덤프 문제에서 라우팅 우선순위나 SDN 개념 풀이가 이상하면 그냥 외우지 않고 교차 확인하며 바로잡는 습관도 이때 자리 잡았습니다.</p>
         </div>
       </article>
 
-      <article class="card" id="collaboration" aria-labelledby="heading-collaboration">
+      <article class="card" id="personality" aria-labelledby="heading-personality">
         <div class="card-header">
           <span class="section-index">03</span>
-          <h2 class="card-title" id="heading-collaboration">직군 간 협업</h2>
+          <h2 class="card-title" id="heading-personality">성격의 장단점</h2>
         </div>
         <div class="card-body">
-          <p>3인 부트캠프 캡스톤 프로젝트에서는 Packet Tracer로 네트워크 인프라 구성을 혼자 맡았습니다. 개발을 맡은 팀원들과 연동이 어긋나지 않도록 부서별 사내 표준 IP 대역(192.168.100~130.0/27)과 화이트리스트 접근통제 정책 목록을 정리해 미리 공유했습니다. 개발 팀원은 제가 정리해 준 대역과 정책을 기준으로 서비스의 IP 접근 제어 기능과 보안 모니터링 화면을 만들었습니다. 서로 쓰는 IP 기준과 허용 규칙을 먼저 문서로 맞춰 둔 덕분에 중간에 설정이 꼬이거나 다시 손대는 일 없이 작업을 마칠 수 있었습니다.</p>
+          <p>저의 장점은 매사 조심스럽고 책임감이 강하다는 점입니다. 맡은 일은 사소한 부분도 그냥 넘기지 않고 끝까지 확인하는 편입니다. 맥주집에서 6개월간 아르바이트를 할 때도 냉장고 구석에 있던 유통기한 지난 소스를 발견해 바로 보고하고 폐기했고, 캡스톤에서 DMZ 서버 접속이 안 됐을 때도 설정을 처음부터 다시 확인해 실제 연결 포트와 설정 인터페이스가 달랐던 원인을 찾아냈습니다.</p>
+          <p>반대로 단점은 책임감이 지나쳐 스스로를 몰아붙이거나 예상치 못한 변수 앞에서 쉽게 불안해지고 남 눈치를 많이 본다는 점입니다. 실제로 부트캠프 장애 모의 훈련 중 우회 경로가 안 잡히자 마음이 급해져 라우터를 초기화했다가 문제를 더 키운 적이 있습니다. 그 뒤로는 불안할수록 바로 손대기보다 현재 상태를 메모로 정리하고, 기능을 하나씩 떼어내 확인하는 습관을 들이고 있습니다.</p>
         </div>
       </article>
 
-      <article class="card" id="verification" aria-labelledby="heading-verification">
+      <article class="card" id="experience" aria-labelledby="heading-experience">
         <div class="card-header">
           <span class="section-index">04</span>
-          <h2 class="card-title" id="heading-verification">확인에 확인을 거듭해야 한다는 것을 깨달았습니다.</h2>
+          <h2 class="card-title" id="heading-experience">직무 관련 경험</h2>
         </div>
         <div class="card-body">
-          <p>캡스톤에서 패킷트레이서로 본사·지사 4개 부서의 VLAN과 /27 서브넷, IP Phone 연동, DMZ 포트포워딩, VPN 터널을 구성했습니다. 그런데 장애 모의 훈련에서 VPN을 적용한 상태로 메인 회선을 끊어 보니 우회 경로가 작동하지 않았습니다. 처음에는 show 명령어로 HSRP와 IPsec 상태를 확인했지만 원인을 찾지 못했고, 마음이 급해져 설정을 지우고 라우터를 초기화하다가 오히려 문제가 더 커졌습니다. 이후 망 구조와 설정을 처음부터 다시 확인하면서, DMZ 접속이 안 되던 문제는 라우터의 스위치 포트 방식과 실제 서버 연결 포트가 맞지 않았던 점을 찾아 바로잡았습니다. HSRP만 단독으로 두었을 때는 회선 장애 시 우회와 복구가 정상적으로 되는 것도 확인했습니다. 다만 VPN까지 올린 상태에서 우회가 끊기는 문제는 시뮬레이터 안에서 끝내 풀지 못했습니다. 그때 이후로 장애가 나면 급하게 초기화부터 하기보다 현재 설정을 먼저 정확히 파악하고, 기능을 하나씩 떼어내 검증하는 습관을 들이게 됐습니다.</p>
+          <p>SKT Aleph 부트캠프 3인 캡스톤 프로젝트에서 Packet Tracer 기반 사내망 인프라 설계와 검증을 전담했습니다. 본사·지사 4개 부서를 VLAN 10~13과 /27 서브넷으로 나누고, Voice VLAN, ACL, HSRP 이중화, IPsec VPN, DMZ 포트포워딩을 구성했습니다.</p>
+          <p>개발 팀원과의 협업에서는 기준을 문서로 먼저 맞추는 데 신경 썼습니다. 부서별 IP 대역(192.168.100~130.0/27)과 화이트리스트 정책을 정리해 공유했고, 막바지에 소속별 권한만으로는 실제 업무를 담기 어렵다고 느껴 부서·개인 예외 권한 추가를 제안했습니다. 백엔드 팀원이 수정 부담을 걱정하자 메모장에 서로의 의견을 적으며 기존 권한을 기본값으로 두고 개인·부서·소속 순 우선순위를 두는 절충안을 찾았고, 테스트 데이터 검증까지 함께 마쳤습니다. 이 외에도 tracert 경로 IP를 WHOIS OpenAPI로 조회하는 앱을 AI 도구로 제작해 여러 PC에서 직접 검증했습니다.</p>
+        </div>
+      </article>
+
+      <article class="card" id="aspiration" aria-labelledby="heading-aspiration">
+        <div class="card-header">
+          <span class="section-index">05</span>
+          <h2 class="card-title" id="heading-aspiration">입사 후 포부</h2>
+        </div>
+        <div class="card-body">
+          <p>입사 후에는 먼저 실제 운영망의 모니터링 체계와 장애 대응 순서, 변경 작업 전후의 검증 절차를 빠르게 익히겠습니다. 부트캠프에서 HSRP 단독 우회는 확인했지만 VPN을 결합했을 때 경로가 돌아오지 않던 문제는 시뮬레이터에서 끝내 풀지 못했습니다. 실습과 실제 운영망의 차이를 인정하고, 현장에서 접하는 장애 사례를 발생 현상, 확인 과정, 조치 결과로 나눠 빠짐없이 기록해 두겠습니다.</p>
+          <p>선임과 동료분들께 배운 실무 노하우를 꾸준히 정리하고 프로토콜과 장비 설정을 복습하면서, 입사 2~3년 뒤에는 장애가 났을 때 증상 확인에 그치지 않고 원인을 단계적으로 좁혀 조치하고 재발 방지까지 정리할 수 있는 엔지니어로 성장하겠습니다. 여기에 리눅스와 클라우드 네트워크도 함께 익혀 네트워크와 서버 전체 흐름을 볼 수 있는 실무자가 되겠습니다.</p>
         </div>
       </article>
     </div>
