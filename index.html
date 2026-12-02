@@ -438,14 +438,6 @@
         <span>김민승 · 자기소개서</span>
       </a>
 
-      <nav class="nav-links" aria-label="자기소개서 목차">
-        <a href="#motivation">지원동기</a>
-        <a href="#growth">성장과정</a>
-        <a href="#personality">성격의 장단점</a>
-        <a href="#experience">직무 관련 경험</a>
-        <a href="#aspiration">입사 후 포부</a>
-      </nav>
-
       <div class="actions">
         <button type="button" class="btn-ghost" id="themeToggle" aria-label="테마 전환">
           <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -546,30 +538,16 @@
   <script>
     (function () {
       const progressBar = document.getElementById("progressBar");
-      const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
-      const sections = navLinks
-        .map((link) => document.querySelector(link.getAttribute("href")))
-        .filter(Boolean);
 
-      function updateProgressAndNav() {
+      function updateProgress() {
         const scrollTop = window.scrollY;
         const docHeight = document.documentElement.scrollHeight - window.innerHeight;
         const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
         progressBar.style.width = pct + "%";
-
-        let currentId = sections[0]?.id;
-        for (const section of sections) {
-          if (section.getBoundingClientRect().top <= 140) {
-            currentId = section.id;
-          }
-        }
-        navLinks.forEach((link) => {
-          link.classList.toggle("active", link.getAttribute("href") === "#" + currentId);
-        });
       }
 
-      window.addEventListener("scroll", updateProgressAndNav, { passive: true });
-      updateProgressAndNav();
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
 
       const root = document.documentElement;
       const toggleBtn = document.getElementById("themeToggle");
